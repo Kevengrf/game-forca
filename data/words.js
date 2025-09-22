@@ -1,0 +1,41 @@
+const wordsWithHints = [
+  { word: "REACT", hint: "Biblioteca JavaScript para criar interfaces de usuário" },
+  { word: "NATIVE", hint: "Usado com React para criar apps móveis" },
+  { word: "EXPO", hint: "Framework para facilitar o desenvolvimento com React Native" },
+  { word: "JAVASCRIPT", hint: "Linguagem de programação padrão da web" },
+  { word: "COMPONENTE", hint: "Parte reutilizável da interface do usuário" },
+  { word: "ESTILO", hint: "Usado para definir a aparência dos componentes" },
+  { word: "PROJETO", hint: "Conjunto de arquivos e pastas para criar um aplicativo" },
+  { word: "ANDROID", hint: "Sistema operacional móvel do Google" },
+  { word: "IOS", hint: "Sistema operacional móvel da Apple" },
+  { word: "MOBILE", hint: "Relacionado a dispositivos móveis" },
+  { word: "CODIGO", hint: "Instruções escritas em uma linguagem de programação" },
+  { word: "DESAFIO", hint: "Um problema a ser resolvido" },
+  { word: "TECLADO", hint: "Periférico para inserir texto" },
+  { word: "VITORIA", hint: "O resultado de ganhar o jogo" },
+  { word: "DERROTA", hint: "O resultado de perder o jogo" },
+  { word: "TENTATIVA", hint: "Uma chance de adivinhar a letra" },
+  { word: "PALAVRA", hint: "O que você está tentando adivinhar" },
+  { word: "SECRETO", hint: "Algo que não é conhecido" },
+  { word: "INTERFACE", hint: "A parte visual de um aplicativo com a qual o usuário interage" },
+  { word: "USUARIO", hint: "A pessoa que usa o aplicativo" },
+  { word: "APLICATIVO", hint: "Um programa de software" },
+  { word: "DESENVOLVEDOR", hint: "A pessoa que cria o aplicativo" },
+  { word: "FRAMEWORK", hint: "Uma estrutura para construir software" },
+  { word: "BIBLIOTECA", hint: "Uma coleção de código reutilizável" },
+  { word: "ESTADO", hint: "Gerencia dados que mudam ao longo do tempo em um componente" },
+  { word: "PROPRIEDADE", hint: "Valores passados para um componente" },
+  { word: "FUNCAO", hint: "Um bloco de código que realiza uma tarefa específica" },
+  { word: "VARIAVEL", hint: "Um contêiner para armazenar dados" },
+  { word: "DEBUG", hint: "O processo de encontrar e corrigir erros no código" },
+  { word: "CONTEXTO", hint: "Forma de passar dados através da árvore de componentes sem passar props manualmente" },
+  { word: "PROMESSA", hint: "Objeto que representa a eventual conclusão (ou falha) de uma operação assíncrona" },
+  { word: "ASSINCRONO", hint: "Operações que não bloqueiam a execução do código" },
+  { word: "MODULAR", hint: "Código dividido em módulos independentes" },
+  { word: "PACOTE", hint: "Um arquivo ou diretório que descreve um projeto com seu `package.json`" },
+  { word: "SCRIPT", hint: "Um programa ou sequência de instruções" }
+];
+
+export const getRandomWord = () => {
+  return wordsWithHints[Math.floor(Math.random() * wordsWithHints.length)];
+};
